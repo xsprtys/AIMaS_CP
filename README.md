@@ -105,8 +105,8 @@ AIMaS_CP/
 
 1. **Клонуйте репозиторій та перейдіть у директорію проєкту:**
    ```bash
-   git clone https://github.com/<твій_логін>/<назва_репозиторію>.git
-   cd <назва_репозиторію>
+   git clone https://github.com/xsprtys/AIMaS_CP.git
+   cd AIMaS_CP
    ```
 
 2. **Створіть та активуйте віртуальне середовище Python (рекомендовано Python 3.10+):**
